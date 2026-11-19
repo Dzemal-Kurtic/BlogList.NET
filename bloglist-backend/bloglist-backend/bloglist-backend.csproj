@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>bloglist_backend</RootNamespace>
+    <UserSecretsId>3ce04ac3-eb16-44d1-8746-ba9d2cd30df1</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
